@@ -36,7 +36,9 @@ Each action generates structured events sent to the backend.
 - Fetch API (HTTP communication)
 
 ---
-
+## How to test
+- frontend/src/pages/ then open login.html on a live server
+  
 ## Project Structure
 
 ```text
