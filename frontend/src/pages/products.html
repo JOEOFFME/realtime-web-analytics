@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartShop | Products</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/products.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">SmartShop</div>
+
+    <nav class="nav-links">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./products.html" class="nav-link active">Products</a>
+      <a href="./cart.html" class="nav-link">Cart</a>
+      <a href="./login.html" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <main class="products-page">
+    <section class="products-hero">
+      <div>
+        <p class="section-eyebrow">Catalog</p>
+        <h1 class="section-title">Discover our products</h1>
+        <p class="section-subtitle">
+          View products, add them to your cart, and generate real-time events
+          for analytics, streaming, and ML insights.
+        </p>
+      </div>
+
+      <div class="products-summary">
+        <div class="summary-card">
+          <span class="summary-label">Available products</span>
+          <strong id="product-count">0</strong>
+        </div>
+        <div class="summary-card">
+          <span class="summary-label">Cart items</span>
+          <strong id="cart-count">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-toolbar">
+      <div class="toolbar-left">
+        <button id="simulate-list-view-btn" class="btn btn-secondary">
+          Simulate Products Page View
+        </button>
+      </div>
+
+      <div class="toolbar-right">
+        <button id="go-to-cart-btn" class="btn btn-primary">
+          Go to Cart
+        </button>
+      </div>
+    </section>
+
+    <section id="products-grid" class="products-grid"></section>
+  </main>
+
+  <script type="module" src="../js/products.js"></script>
+</body>
+</html>

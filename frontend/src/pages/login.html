@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartShop | Login</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/login.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">SmartShop</div>
+
+    <nav class="nav-links">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./products.html" class="nav-link">Products</a>
+      <a href="./cart.html" class="nav-link">Cart</a>
+      <a href="./login.html" class="nav-link active">Login</a>
+    </nav>
+  </header>
+
+  <main class="login-page">
+    <section class="login-layout">
+      <div class="login-panel">
+        <p class="section-eyebrow">Authentication</p>
+        <h1 class="login-title">Sign in to SmartShop</h1>
+        <p class="login-subtitle">
+          This simple login page helps generate user-level events for the streaming
+          pipeline and keeps the browsing session more realistic.
+        </p>
+
+        <form id="login-form" class="login-form">
+          <label for="username" class="form-label">Username</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            class="form-input"
+            placeholder="Enter your username"
+            maxlength="30"
+            required
+          />
+
+          <label for="device-note" class="form-label">Optional note</label>
+          <input
+            id="device-note"
+            name="device-note"
+            type="text"
+            class="form-input"
+            placeholder="Example: testing mobile behavior"
+            maxlength="60"
+          />
+
+          <div class="login-actions">
+            <button type="submit" class="btn btn-primary">Login</button>
+            <button type="button" id="guest-login-btn" class="btn btn-secondary">
+              Continue as Guest
+            </button>
+          </div>
+        </form>
+
+        <div id="login-feedback" class="login-feedback"></div>
+      </div>
+
+      <aside class="login-info-card">
+        <h3>Why this page matters</h3>
+        <ul>
+          <li><span>login_attempt</span> Track user authentication behavior</li>
+          <li><span>user_id</span> Keep a stable user identifier across pages</li>
+          <li><span>session_id</span> Associate actions to the same browsing session</li>
+          <li><span>analytics</span> Study user journeys and conversion behavior</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+
+  <script type="module" src="../js/login.js"></script>
+</body>
+</html>

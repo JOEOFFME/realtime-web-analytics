@@ -1,0 +1,54 @@
+Backend Module — FastAPI + Kafka Producer
+
+Objective
+
+This backend is the bridge between the frontend and Kafka.
+
+The frontend sends user actions through HTTP requests.
+The backend must:
+
+1. receive these events
+2. validate the payload
+3. enrich the event
+4. publish the final JSON message to Kafka topic `web_events`
+
+---
+
+Global architecture
+
+Frontend (HTML/CSS/JS)
+→ POST /track
+→ FastAPI
+→ Kafka Producer
+→ Kafka Topic `web_events`
+→ Spark Structured Streaming (Scala)
+
+---
+
+Expected endpoint
+
+### POST `/track`
+
+The frontend sends JSON payloads such as:
+
+{
+  "event_type": "add_to_cart",
+  "page": "/products",
+  "user_id": "user_001",
+  "session_id": "sess_123",
+  "product_id": "P001",
+  "category": "electronics",
+  "price": 89.99,
+  "device": "desktop"
+}
+
+Frontend files relevant for backend integration
+
+Ilyass, You should look at the following frontend files to understand
+how events are sent and what payloads are expected.
+
+Main files to inspect
+
+1. Event sending logic
+frontend/src/js/api.js
+frontend/src/js/events.js

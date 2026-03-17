@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartShop | Home</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">SmartShop</div>
+
+    <nav class="nav-links">
+      <a href="./index.html" class="nav-link active">Home</a>
+      <a href="./products.html" class="nav-link">Products</a>
+      <a href="./cart.html" class="nav-link">Cart</a>
+      <a href="./login.html" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <main class="home-page">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-badge">Real-Time Shopping Analytics</p>
+        <h1>Welcome to SmartShop</h1>
+        <p class="hero-text">
+          Explore products, add them to your cart, and see how user activity
+          can be tracked in real time through Kafka, Spark Streaming, and a live dashboard.
+        </p>
+
+        <div class="hero-actions">
+          <button id="browse-products-btn" class="btn btn-primary">
+            Browse Products
+          </button>
+          <button id="simulate-home-view-btn" class="btn btn-secondary">
+            Simulate Home Event
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Live Event Examples</h3>
+        <ul>
+          <li><span>page_view</span> User opens the homepage</li>
+          <li><span>product_view</span> User views a product</li>
+          <li><span>add_to_cart</span> User adds an item</li>
+          <li><span>purchase</span> User confirms checkout</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <h3>Streaming Events</h3>
+        <p>Each click can become an event sent to the backend and then to Kafka.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Real-Time Processing</h3>
+        <p>Spark Structured Streaming consumes events and computes live metrics.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>ML Insights</h3>
+        <p>The dashboard can later include anomaly detection and recommendations.</p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { trackEvent } from "../js/events.js";
+
+    const browseBtn = document.getElementById("browse-products-btn");
+    const simulateBtn = document.getElementById("simulate-home-view-btn");
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      await trackEvent({
+        eventType: "page_view",
+        page: "/home"
+      });
+    });
+
+    browseBtn.addEventListener("click", async () => {
+      await trackEvent({
+        eventType: "page_view",
+        page: "/products"
+      });
+
+      window.location.href = "./products.html";
+    });
+
+    simulateBtn.addEventListener("click", async () => {
+      await trackEvent({
+        eventType: "page_view",
+        page: "/home"
+      });
+
+      alert("Home page event sent.");
+    });
+  </script>
+</body>
+</html>

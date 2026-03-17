@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartShop | Cart</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/cart.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">SmartShop</div>
+
+    <nav class="nav-links">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="./products.html" class="nav-link">Products</a>
+      <a href="./cart.html" class="nav-link active">Cart</a>
+      <a href="./login.html" class="nav-link">Login</a>
+    </nav>
+  </header>
+
+  <main class="cart-page">
+    <section class="cart-header">
+      <div>
+        <p class="section-eyebrow">Shopping Cart</p>
+        <h1 class="section-title">Your selected items</h1>
+        <p class="section-subtitle">
+          Review your items, remove products, and simulate checkout and purchase events.
+        </p>
+      </div>
+
+      <div class="cart-stats">
+        <div class="cart-stat-card">
+          <span>Items</span>
+          <strong id="cart-items-count">0</strong>
+        </div>
+        <div class="cart-stat-card">
+          <span>Total</span>
+          <strong id="cart-total-value">$0.00</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="cart-layout">
+      <div id="cart-items-container" class="cart-items-container">
+        <!-- contenu injecté par JS -->
+      </div>
+
+      <aside class="cart-summary">
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+          <span>Items</span>
+          <strong id="summary-items-count">0</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Estimated total</span>
+          <strong id="summary-total-price">$0.00</strong>
+        </div>
+
+        <div class="summary-actions">
+          <button id="continue-shopping-btn" class="btn btn-secondary">
+            Continue Shopping
+          </button>
+          <button id="checkout-btn" class="btn btn-primary">
+            Checkout
+          </button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script type="module" src="../js/cart.js"></script>
+</body>
+</html>
