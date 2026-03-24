@@ -1,0 +1,12 @@
+{
+  "event_id":   "119d9571-ad8a-4afe-93f6-bebc68b03d06",
+  "event_time": "2026-03-24T21:48:37.978406+00:00",
+  "event_type": "add_to_cart",
+  "user_id":    "user_001",
+  "session_id": "sess_123",
+  "page":       "/products",
+  "product_id": "P001",
+  "category":   "electronics",
+  "price":      89.99,
+  "device":     "desktop"
+}

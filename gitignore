@@ -1,0 +1,69 @@
+# ─── Python Virtual Environment ───────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ─── Environment Variables (secrets) ──────────────────────────────
+.env
+*.env
+!.env.example
+
+# ─── Python Cache ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─── Pytest ───────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ─── Logs ─────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Spark ────────────────────────────────────────────────────────
+checkpoints/
+output/
+spark-warehouse/
+derby.log
+metastore_db/
+
+# ─── Scala / SBT ──────────────────────────────────────────────────
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.scala-build/
+*.class
+
+# ─── Java ─────────────────────────────────────────────────────────
+*.jar
+*.war
+*.class
+
+# ─── Kafka / Docker ───────────────────────────────────────────────
+kafka-logs/
+zookeeper-data/
+
+# ─── IDEs ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ─── OS Files ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Parquet / Data outputs ───────────────────────────────────────
+*.parquet
+*.snappy.parquet
+data/
