@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0f1117;
+  color: #ffffff;
+  padding: 24px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+#last-updated {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ── Metric cards ── */
+.metrics-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: #1c1f2e;
+  border: 1px solid #2a2d3e;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.metric-label {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.metric-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #4f8ef7;
+}
+
+/* ── Chart cards ── */
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.chart-card {
+  background: #1c1f2e;
+  border: 1px solid #2a2d3e;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chart-card h2 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #ccc;
+  margin-bottom: 16px;
+}
+
+canvas {
+  width: 100% !important;
+  height: 220px !important;
+}
