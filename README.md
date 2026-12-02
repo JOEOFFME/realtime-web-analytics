@@ -4,6 +4,9 @@ An educational real-time e-commerce analytics pipeline: track website events, pu
 
 ## Architecture
 
+![Streaming pipeline architecture](assets/pipeline-architecture.svg)
+
+
 ```text
 SmartShop frontend (browser)
           |
